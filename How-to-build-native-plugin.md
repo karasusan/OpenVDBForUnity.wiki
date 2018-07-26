@@ -4,8 +4,8 @@ OpenVDB native plugin
 
 homebrew
 
-```
-# Install git, python, cmake
+```sh
+# Install git, python3, cmake
 brew install git
 brew install python
 brew install cmake
