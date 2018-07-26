@@ -1,5 +1,7 @@
 OpenVDB native plugin 
 
+# Install Conan
+
 ## Mac
 
 homebrew
@@ -32,3 +34,17 @@ choco install cmake --installargs ‘ADD_CMAKE_TO_PATH=System’
 
 pip install conan
 ```
+
+# Build with Conan
+
+```sh
+git clone https://github.com/karasusan/OpenVDBForUnity.git
+cd Plugins
+mkdir build
+cd build
+conan install ..
+conan source ..
+conan build ..
+```
+
+
