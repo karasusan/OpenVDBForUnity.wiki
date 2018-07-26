@@ -38,15 +38,15 @@ pip install conan
 # Build with Conan
 
 ```sh
-# download plugin source code from github
+# download the source code from github
 git clone https://github.com/karasusan/OpenVDBForUnity.git
 
-# create a folder to build
+# create a folder to build the plugin
 cd OpenVDBForUnity/Plugins
 mkdir build
 cd build
 
-# execute conan command
+# execute conan commands
 conan install ..
 conan source ..
 conan build ..
