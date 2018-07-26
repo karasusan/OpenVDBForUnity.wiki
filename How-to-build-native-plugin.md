@@ -25,9 +25,10 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 
 ```powershell
 # Install git, python3, cmake
-choco git
-choco python
-choco cmake
+# Need installargs when you install cmake  
+choco install git
+choco install python
+choco install cmake --installargs ‘ADD_CMAKE_TO_PATH=System’ 
 
 pip install conan
 ```
