@@ -2,6 +2,13 @@ OpenVDB native plugin
 
 # Install Conan
 
+[Conan](https://conan.io/) is a multi-platform package manager for C++.
+
+The following arguments will be listed as reasons for introducing Conan.
+
+- Automated dependency management
+- Controll multi-platform configration
+
 ## Mac
 
 homebrew
