@@ -12,6 +12,7 @@ To build the cross-platform native plugin, use [Conan](https://conan.io) and [CM
 ```sh
 # Install git, python3, cmake
 brew install git
+brew install git-lfs
 brew install python
 brew install cmake
 
@@ -30,6 +31,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 # Install git, python3, cmake
 # Need installargs when you install cmake  
 choco install git
+choco install git-lfs
 choco install python
 choco install cmake --installargs ‘ADD_CMAKE_TO_PATH=System’ 
 
