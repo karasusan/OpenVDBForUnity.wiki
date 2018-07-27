@@ -1,15 +1,13 @@
-OpenVDB native plugin 
-
-# Install Conan
+To build the cross-platform native plugin, use [Conan](https://conan.io) and [CMake](https://cmake.org).
 
 [Conan](https://conan.io/) is a multi-platform package manager for C++. The following arguments will be listed as reasons for introducing Conan.
 
 - Automated dependency management
 - Controll multi-platform configration
 
-## Mac
+# Install Conan and CMake
 
-homebrew
+## Mac
 
 ```sh
 # Install git, python3, cmake
@@ -22,8 +20,6 @@ pip install conan
 ```
 
 ## Windows
-
-chocolatey
 
 ```powershell
 # Install Chocolatey
